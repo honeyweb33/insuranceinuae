@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Best Insurance Services in UAE - Health, Auto, Life & Business Insurance" />
+  <meta name="keywords" content="UAE Insurance, Health Insurance UAE, Car Insurance UAE, Life Insurance Dubai, Business Insurance Abu Dhabi" />
+  <title>UAE Insurance Services</title>
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {font-family: Arial, sans-serif; line-height:1.6; color:#333;}
+
+    /* Navigation */
+    nav {position:sticky; top:0; width:100%; background:#fff; display:flex; justify-content:space-between; align-items:center; padding:0.8rem 5%; box-shadow:0 2px 5px rgba(0,0,0,0.1); z-index:1000;}
+    nav .logo {font-weight:bold; font-size:1.2rem; color:#ff6600;}
+    nav ul {list-style:none; display:flex; gap:1rem;}
+    nav ul li a {color:#333; text-decoration:none; padding:0.5rem;}
+    nav ul li a:hover {color:#ff6600;}
+    .menu-toggle {display:none; font-size:1.5rem; cursor:pointer;}
+
+    @media(max-width:768px){
+      nav ul {display:none; flex-direction:column; background:#fff; position:absolute; top:60px; right:0; width:200px; box-shadow:0 2px 8px rgba(0,0,0,0.2);}
+      nav ul.active {display:flex;}
+      .menu-toggle {display:block;}
+    }
+
+    header {background:url('https://via.placeholder.com/1600x600?text=Insurance+UAE') no-repeat center/cover; height:100vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; color:#fff;}
+    header h1 {font-size:3rem; animation:fadeIn 2s;}
+    header p {margin:1rem 0; font-size:1.2rem;}
+    header a.cta {padding:0.8rem 1.5rem; background:#ff6600; color:#fff; border-radius:5px; text-decoration:none; font-weight:bold; transition:0.3s;}
+    header a.cta:hover {background:#e05500;}
+
+    section {padding:4rem 10%;}
+    h2 {margin-bottom:1rem; font-size:2rem; color:#ff6600;}
+
+    .form-section {background:#f9f9f9;}
+    form {display:grid; gap:1rem; max-width:500px; margin:auto;}
+    input, button {padding:0.8rem; font-size:1rem; border:1px solid #ccc; border-radius:5px;}
+    button {background:#ff6600; color:#fff; border:none; cursor:pointer; transition:0.3s;}
+    button:hover {background:#e05500;}
+
+    .services {display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1.5rem;}
+    .service {background:#fff; border:1px solid #eee; padding:1.5rem; border-radius:10px; text-align:center; transition:0.3s;}
+    .service img {max-width:50px; margin-bottom:1rem;}
+    .service:hover {transform:translateY(-5px); box-shadow:0 4px 10px rgba(0,0,0,0.1);}
+
+    .testimonials {display:flex; overflow-x:auto; gap:1rem;}
+    .testimonial {min-width:250px; background:#fff; padding:1rem; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1);}
+
+    .blogs {display:grid; gap:1.5rem; grid-template-columns:repeat(auto-fit,minmax(250px,1fr));}
+    .blog {border:1px solid #ddd; padding:1rem; border-radius:8px; cursor:pointer; background:#fff; transition:0.3s;}
+    .blog:hover {background:#f1f1f1;}
+
+    .modal {display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.7); justify-content:center; align-items:center;}
+    .modal-content {background:#fff; padding:2rem; border-radius:10px; max-width:600px;}
+    .close {float:right; cursor:pointer; font-size:1.2rem;}
+
+    footer {background:#222; color:#fff; padding:2rem 10%;}
+    footer p {margin-top:1rem; font-size:0.9rem;}
+
+    iframe {width:100%; height:300px; border:0; margin-top:1rem;}
+
+    /* WhatsApp floating button */
+    .whatsapp-float {
+      position:fixed;
+      width:60px;
+      height:60px;
+      bottom:20px;
+      right:20px;
+      background:#25D366;
+      color:#fff;
+      border-radius:50%;
+      text-align:center;
+      font-size:30px;
+      box-shadow:0 2px 5px rgba(0,0,0,0.3);
+      z-index:1000;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-decoration:none;
+    }
+
+    @keyframes fadeIn {from{opacity:0;} to{opacity:1;}}
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">UAE Insurance</div>
+    <div class="menu-toggle" onclick="document.querySelector('nav ul').classList.toggle('active')">☰</div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#blogs">Blogs</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <h1>Trusted Insurance Services in UAE</h1>
+    <p>Get Health, Car, Life & Business Insurance at Best Rates</p>
+    <a href="#leadform" class="cta">Get a Free Quote</a>
+  </header>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>We provide reliable and affordable insurance solutions across the UAE, including Dubai, Abu Dhabi, and Sharjah. Our mission is to secure your life, health, and assets with comprehensive insurance plans.</p>
+  </section>
+
+  <section id="services">
+    <h2>Our Insurance Services</h2>
+    <div class="services">
+      <div class="service"><img src="https://via.placeholder.com/50" alt="Car"> 🚗 Car Insurance</div>
+      <div class="service"><img src="https://via.placeholder.com/50" alt="Health"> 🏥 Health Insurance</div>
+      <div class="service"><img src="https://via.placeholder.com/50" alt="Life"> 👨‍👩‍👦 Life Insurance</div>
+      <div class="service"><img src="https://via.placeholder.com/50" alt="Business"> 🏢 Business Insurance</div>
+    </div>
+  </section>
+
+  <section class="form-section" id="leadform">
+    <h2>Request a Free Quote</h2>
+    <form id="leadForm">
+      <input type="text" name="name" placeholder="Full Name" required />
+      <input type="email" name="email" placeholder="Email" required />
+      <input type="tel" name="phone" placeholder="Phone" required />
+      <input type="text" name="city" placeholder="City" required />
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <section id="testimonials">
+    <h2>What Our Clients Say</h2>
+    <div class="testimonials">
+      <div class="testimonial">“Best insurance service in Dubai!” – Ahmed</div>
+      <div class="testimonial">“Affordable health plans for my family.” – Fatima</div>
+      <div class="testimonial">“Quick support and excellent advice.” – John</div>
+    </div>
+  </section>
+
+  <section id="blogs">
+    <h2>Latest Blogs</h2>
+    <div class="blogs">
+      <div class="blog" onclick="openBlog(1)">Why Car Insurance is Mandatory in UAE</div>
+      <div class="blog" onclick="openBlog(2)">Top 5 Health Insurance Plans in Dubai</div>
+      <div class="blog" onclick="openBlog(3)">Life Insurance Tips for Expats in UAE</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@uaeinsurance.com | Phone: +971-123-456-789</p>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d115808.55606699486!2d55.17128!3d25.0657!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f434f7f9b8e7f%3A0xe9d15dd16f3a8367!2sDubai%2C%20UAE!5e0!3m2!1sen!2sae!4v1600000000000"></iframe>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 UAE Insurance Services. All rights reserved.</p>
+  </footer>
+
+  <!-- Blog Modal -->
+  <div class="modal" id="blogModal">
+    <div class="modal-content">
+      <span class="close" onclick="closeBlog()">&times;</span>
+      <div id="blogContent"></div>
+    </div>
+  </div>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/971XXXXXXXXX" target="_blank" class="whatsapp-float">💬</a>
+
+  <script>
+    const blogs = {
+      1: "<h3>Why Car Insurance is Mandatory in UAE</h3><p>Car insurance in UAE is mandatory as per RTA rules. It ensures financial protection in case of accidents and legal compliance.</p>",
+      2: "<h3>Top 5 Health Insurance Plans in Dubai</h3><p>Dubai offers a variety of health insurance plans that cover residents and expats with comprehensive benefits.</p>",
+      3: "<h3>Life Insurance Tips for Expats in UAE</h3><p>Expats in UAE should secure life insurance to protect their families. Choose plans that cover repatriation and long-term benefits.</p>"
+    };
+
+    function openBlog(id){
+      document.getElementById('blogContent').innerHTML = blogs[id];
+      document.getElementById('blogModal').style.display = 'flex';
+    }
+
+    function closeBlog(){
+      document.getElementById('blogModal').style.display = 'none';
+    }
+
+    // Google Sheets Integration
+    const form = document.getElementById('leadForm');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      const data = {
+        name: form.name.value,
+        email: form.email.value,
+        phone: form.phone.value,
+        city: form.city.value
+      };
+      fetch("https://script.google.com/macros/s/AKfycbxdVTpo0abRxG0X2O5upXJxwKK71DAw4aof6G_GlMGYKYNJ_mqoA7M7T5NWRlFgLhiI/exec", {
+        method: "POST",
+        body: JSON.stringify(data),
+        headers: {"Content-Type": "application/json"}
+      })
+      .then(res => alert("Thank you! Your request has been submitted."))
+      .catch(err => alert("Error! Please try again."));
+      form.reset();
+    });
+  </script>
+</body>
+</html>
